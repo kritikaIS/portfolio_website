@@ -51,7 +51,7 @@ const Hero = () => {
           showBorder={false}
           className="text-center text-4xl md:text-8xl lg:text-9xl px-[5%]"
         >
-          <h1>SAHIL MURHEKAR</h1>
+          <h1>KRITIKA VARYANI</h1>
         </GradientText>
       </div>
 
@@ -62,10 +62,10 @@ const Hero = () => {
         }`}
       >
         <h4 className="text-center text-sm md:text-md lg:text-lg">
-          From insightful data analytics and cutting-edge machine learning to
-          creative design, full-stack web development, IoT innovation, and
-          impactful digital marketing — I craft intelligent solutions that
-          connect technology, creativity, and strategy.
+          AI and Computer Vision enthusiast with strong foundations in full-stack
+          development and deep learning — building end-to-end web applications,
+          deep learning models for real-world assistive applications, and scalable
+          backend APIs that connect technology and impact.
         </h4>
       </div>
 

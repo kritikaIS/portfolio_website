@@ -283,68 +283,26 @@ const Skills = () => {
           ref={progSectionRef}
         >
           <div className="flex justify-center items-center text-2xl font-black gradient-text">
-            PROGRAMMING
+            PROGRAMMING LANGUAGES
           </div>
           <div className="flex flex-wrap gap-8 justify-center items-center">
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  progImg1InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/python.png"
-                alt="Python"
-                ref={progImg1Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${progImg1InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/python.png" alt="Python" ref={progImg1Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  progImg2InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/cpp.png"
-                alt="C++"
-                ref={progImg2Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${progImg2InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/java.png" alt="Java" ref={progImg2Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  progImg3InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/java.png"
-                alt="Java"
-                ref={progImg3Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${progImg3InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/cpp.png" alt="C++" ref={progImg3Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  progImg4InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/c.png"
-                alt="C"
-                ref={progImg4Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${progImg4InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/js.png" alt="JavaScript" ref={progImg4Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  progImg5InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/sql.png"
-                alt="SQL"
-                ref={progImg5Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${progImg5InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/sql.png" alt="SQL" ref={progImg5Ref} />
+            </Magnet>
+            <Magnet padding={50} disabled={false} magnetStrength={5}>
+              <img className={`h-20 transition-transform hover:scale-110 ${progImg5InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/c.png" alt="C" />
             </Magnet>
           </div>
         </div>
@@ -358,83 +316,32 @@ const Skills = () => {
           ref={bigDataSectionRef}
         >
           <div className="flex justify-center items-center text-2xl font-black gradient-text">
-            BIG DATA TOOLS
+            WEB DEVELOPMENT
           </div>
           <div className="flex flex-wrap gap-8 justify-center items-center">
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  bigDataImg1InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/hadoop.png"
-                alt="Hadoop"
-                ref={bigDataImg1Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${bigDataImg1InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/react.png" alt="React.js" ref={bigDataImg1Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  bigDataImg2InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/hive.png"
-                alt="Hive"
-                ref={bigDataImg2Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${bigDataImg2InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/tailwind.png" alt="Tailwind CSS" ref={bigDataImg2Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                style={{ filter: "invert()" }}
-                className={`h-20 transition-transform hover:scale-110 ${
-                  bigDataImg3InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/hbase.png"
-                alt="HBase"
-                ref={bigDataImg3Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${bigDataImg3InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/html.png" alt="HTML5" ref={bigDataImg3Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  bigDataImg4InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/mongodb.png"
-                alt="MongoDB"
-                ref={bigDataImg4Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${bigDataImg4InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/css.png" alt="CSS3" ref={bigDataImg4Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                style={{ filter: "invert()" }}
-                className={`h-20 transition-transform hover:scale-110 ${
-                  bigDataImg5InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/cassandra.png"
-                alt="Cassandra"
-                ref={bigDataImg5Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${bigDataImg5InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/nodejs.png" alt="Node.js" ref={bigDataImg5Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                style={{ filter: "invert()" }}
-                className={`h-20 transition-transform hover:scale-110 ${
-                  bigDataImg6InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/spark.png"
-                alt="Spark"
-                ref={bigDataImg6Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${bigDataImg6InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/expressjs.png" alt="Express.js" ref={bigDataImg6Ref} />
+            </Magnet>
+            <Magnet padding={50} disabled={false} magnetStrength={5}>
+              <img className={`h-20 transition-transform hover:scale-110 ${bigDataImg6InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/flask.png" alt="Flask" />
+            </Magnet>
+            <Magnet padding={50} disabled={false} magnetStrength={5}>
+              <img className={`h-20 transition-transform hover:scale-110 ${bigDataImg6InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/django.png" alt="Django" />
             </Magnet>
           </div>
         </div>
@@ -448,188 +355,26 @@ const Skills = () => {
           ref={webDevSectionRef}
         >
           <div className="flex justify-center items-center text-center text-2xl font-black gradient-text">
-            WEB DEVELOPMENT
+            DATABASES & DEVOPS
           </div>
           <div className="flex flex-wrap gap-8 justify-center items-center">
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg1InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/figma.png"
-                alt="Figma"
-                ref={webDevImg1Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${webDevImg1InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/mongodb.png" alt="MongoDB" ref={webDevImg1Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg2InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/framer.png"
-                alt="Framer"
-                ref={webDevImg2Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${webDevImg2InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/jwt.png" alt="JWT" ref={webDevImg2Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg3InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/html.png"
-                alt="HTML"
-                ref={webDevImg3Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${webDevImg3InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/docker.png" alt="Docker" ref={webDevImg3Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg4InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/css.png"
-                alt="CSS"
-                ref={webDevImg4Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${webDevImg4InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/git.png" alt="Git" ref={webDevImg4Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg5InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/tailwind.png"
-                alt="Tailwind CSS"
-                ref={webDevImg5Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${webDevImg5InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/github.png" alt="GitHub" ref={webDevImg5Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg6InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/js.png"
-                alt="JavaScript"
-                ref={webDevImg6Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg7InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/astro.png"
-                alt="Astro"
-                ref={webDevImg7Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg8InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/logo.svg"
-                alt="Logo"
-                ref={webDevImg8Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg9InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/react.png"
-                alt="React"
-                ref={webDevImg9Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg10InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/nodejs.png"
-                alt="Node.js"
-                ref={webDevImg10Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg11InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/expressjs.png"
-                alt="Express.js"
-                ref={webDevImg11Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg12InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/flask.png"
-                alt="Flask"
-                ref={webDevImg12Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg13InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/django.png"
-                alt="Django"
-                ref={webDevImg13Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg14InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/jwt.png"
-                alt="JWT"
-                ref={webDevImg14Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  webDevImg15InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/socketio.png"
-                alt="Socket.IO"
-                ref={webDevImg15Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${webDevImg6InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/socketio.png" alt="Socket.IO" ref={webDevImg6Ref} />
             </Magnet>
           </div>
         </div>
@@ -643,117 +388,32 @@ const Skills = () => {
           ref={dataScienceSectionRef}
         >
           <div className="flex justify-center items-center text-2xl font-black gradient-text">
-            DATA SCIENCE
+            AI / ML
           </div>
           <div className="flex flex-wrap gap-8 justify-center items-center">
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  dataScienceImg1InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/opencv.png"
-                alt="OpenCV"
-                ref={dataScienceImg1Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${dataScienceImg1InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/pytorch.png" alt="PyTorch" ref={dataScienceImg1Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  dataScienceImg2InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/matplotlib.png"
-                alt="Matplotlib"
-                ref={dataScienceImg2Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${dataScienceImg2InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/tensorflow.png" alt="TensorFlow" ref={dataScienceImg2Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  dataScienceImg3InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/pandas.png"
-                alt="Pandas"
-                ref={dataScienceImg3Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${dataScienceImg3InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/opencv.png" alt="OpenCV" ref={dataScienceImg3Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  dataScienceImg4InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/numpy.png"
-                alt="NumPy"
-                ref={dataScienceImg4Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${dataScienceImg4InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/scikitlearn.png" alt="Scikit-learn" ref={dataScienceImg4Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  dataScienceImg5InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/scikitlearn.png"
-                alt="Scikit-learn"
-                ref={dataScienceImg5Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${dataScienceImg5InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/pandas.png" alt="Pandas" ref={dataScienceImg5Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  dataScienceImg6InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/pytorch.png"
-                alt="PyTorch"
-                ref={dataScienceImg6Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${dataScienceImg6InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/numpy.png" alt="NumPy" ref={dataScienceImg6Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 transition-transform hover:scale-110 ${
-                  dataScienceImg7InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/tensorflow.png"
-                alt="TensorFlow"
-                ref={dataScienceImg7Ref}
-              />
+              <img className={`h-20 transition-transform hover:scale-110 ${dataScienceImg7InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/matplotlib.png" alt="Matplotlib" ref={dataScienceImg7Ref} />
             </Magnet>
             <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                className={`h-20 rounded-lg transition-transform hover:scale-110 ${
-                  dataScienceImg8InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/powerbi.png"
-                alt="Power BI"
-                ref={dataScienceImg8Ref}
-              />
-            </Magnet>
-            <Magnet padding={50} disabled={false} magnetStrength={5}>
-              <img
-                style={{ filter: "invert()" }}
-                className={`h-20 transition-transform hover:scale-110 ${
-                  dataScienceImg9InView
-                    ? "animate__animated animate__zoomIn animate__delay-0s"
-                    : "opacity-0"
-                }`}
-                src="/assets/llms.png"
-                alt="LLMs"
-                ref={dataScienceImg9Ref}
-              />
+              <img style={{ filter: "invert()" }} className={`h-20 transition-transform hover:scale-110 ${dataScienceImg8InView ? "animate__animated animate__zoomIn animate__delay-0s" : "opacity-0"}`} src="/assets/llms.png" alt="LLMs / LangChain" ref={dataScienceImg8Ref} />
             </Magnet>
           </div>
         </div>

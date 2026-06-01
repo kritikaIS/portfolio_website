@@ -9,20 +9,27 @@ import Skills from "./components/Skills";
 import Highlights from "./components/Highlights";
 import Contact from "./components/Contact";
 import Particles from "./components/Particles";
+import AuroraBackground from "./components/AuroraBackground";
+import AnimatedCursor from "./components/AnimatedCursor";
 
 function App() {
   return (
     <>
-      <div style={{ width: "100%", height: "100%", position: "fixed" }}>
+      <AnimatedCursor />
+      <AuroraBackground />
+
+      {/* Particles layer on top of aurora */}
+      <div style={{ width: "100%", height: "100%", position: "fixed", zIndex: -1 }}>
         <Particles
-          particleColors={["#ffffff", "#ffffff"]}
-          particleCount={300}
+          particleColors={["#a78bfa", "#60a5fa", "#f472b6", "#ffffff", "#818cf8"]}
+          particleCount={180}
           particleSpread={10}
-          speed={0.5}
-          particleBaseSize={100}
+          speed={0.4}
+          particleBaseSize={80}
           moveParticlesOnHover={true}
           alphaParticles={true}
-          disableRotation={true}
+          disableRotation={false}
+          sizeRandomness={1.2}
         />
       </div>
 

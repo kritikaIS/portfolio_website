@@ -37,12 +37,17 @@
   --noise: 0;
 }
 
+/* Hide native cursor — replaced by AnimatedCursor */
+*, *::before, *::after {
+  cursor: none !important;
+}
+
 .gradient-text {
   background: linear-gradient(
     to right,
     #ffffff,
-    #666666
-  ); /* Customize colors */
+    #999999
+  );
   -webkit-text-fill-color: transparent;
   -webkit-background-clip: text;
   background-clip: text;

@@ -99,19 +99,19 @@ const Journey = () => {
               </svg>
             </div>
             <div className="timeline-start mb-10 md:text-end">
-              <time className="font-mono italic">Sep 2022 - May 2026</time>
+              <time className="font-mono italic">Aug 2023 – Present</time>
               <div className="text-lg font-black">
-                Bachelors in Information Technology
+                B.Tech — Computer Science & Engineering
               </div>
               <h1 style={{ filter: "opacity(0.7)" }} className="text-sm italic">
                 Vellore Institute of Technology, Vellore
               </h1>
               <h4 className="text-sm pt-4">
-                Completed advanced coursework in core CS subjects, including
-                DSA, DBMS, OS, CN, and InfoSec. Selected for a competitive
-                research program on machine learning applications. Served as
-                Tech-Operations Lead and Vice-Chairman of TAM-VIT, organizing
-                30+ AI/ML workshops for 100+ participants.
+                Pursuing B.Tech in CSE with a CGPA of 9.21/10. Completed advanced
+                coursework in DSA, DBMS, OOP, Computer Architecture, Theory of
+                Computation, and Web Development. Active Core Committee Member of
+                ISTE-VIT, leading web development for national-level events including
+                Horizon 2024-25 attracting 1000+ student visitors.
               </h4>
             </div>
             <hr />
@@ -140,19 +140,18 @@ const Journey = () => {
               </svg>
             </div>
             <div className="timeline-end md:mb-10">
-              <time className="font-mono italic">Jun 2025 - Jul 2025</time>
-              <div className="text-lg font-black">AI Research Intern</div>
+              <time className="font-mono italic">Mar 2026 – May 2026</time>
+              <div className="text-lg font-black">Backend Developer</div>
               <h1 style={{ filter: "opacity(0.7)" }} className="text-sm italic">
-                J. M. Baxi & Co., Mumbai
+                Subscription Delivery Platform (Remote)
               </h1>
               <h4 className="text-sm pt-4">
-                I have mastered marine logistics and port management,
-                pinpointing AI integration opportunities to boost efficiency by
-                20%. I built AI solutions from scratch, developed ML models that
-                improved vessel scheduling by 15%, and used AWS Textract and
-                LLMs to cut tariff analysis time by 30%. I also created
-                AI-driven recommendation systems with risk scoring, enhancing
-                reliability by 25%.
+                Built a subscription and delivery management platform using Java,
+                Spring Boot, PostgreSQL, and React.js. Developed RESTful APIs for
+                onboarding, subscriptions, wallet management, and automated order
+                processing. Designed normalized database schemas with audit logging,
+                wallet ledger tracking, and scheduler workflows. Implemented
+                subscription lifecycle management and secure JWT-based authentication.
               </h4>
             </div>
             <hr />
@@ -180,20 +179,18 @@ const Journey = () => {
               </svg>
             </div>
             <div className="timeline-start mb-10 md:text-end">
-              <time className="font-mono italic">Jul 2024 - Dec 2024</time>
-              <div className="text-lg font-black">Deep Learning Intern</div>
+              <time className="font-mono italic">Jun 2024 – Present</time>
+              <div className="text-lg font-black">Core Committee Member — Web Development</div>
               <h1 style={{ filter: "opacity(0.7)" }} className="text-sm italic">
-                Prezitec Health Pvt. Ltd. AIIMS New Delhi
+                ISTE-VIT, Vellore
               </h1>
               <h4 className="text-sm pt-4">
-                Engineered a deep learning image processing pipeline across 3
-                projects, enhancing customer segmentation and campaign impact.
-                Designed a user interface for SONAR injection systems, cutting
-                staff training needs by 40% and boosting efficiency. Improved
-                product performance by increasing needle precision by 30% and
-                accuracy by 25%. Restructured quality control protocols,
-                reducing manufacturing defects by 50% and elevating product
-                reliability.
+                Developed and deployed event websites supporting 1000+ users with
+                responsive and user-friendly interfaces. Managed high-traffic
+                deployments and resolved production issues, ensuring 100% uptime
+                during major events. Led development for Horizon 2024-25, ISTE-VIT's
+                national-level technical fest. Collaborated with cross-functional
+                teams using Git workflows to deliver web solutions for technical events.
               </h4>
             </div>
             <hr />
@@ -222,56 +219,13 @@ const Journey = () => {
               </svg>
             </div>
             <div className="timeline-end md:mb-10">
-              <time className="font-mono italic">Jun 24 - Jul 24</time>
-              <div className="text-lg font-black">Web Developer Intern</div>
+              <time className="font-mono italic">2022</time>
+              <div className="text-lg font-black">Class XII — CBSE</div>
               <h1 style={{ filter: "opacity(0.7)" }} className="text-sm italic">
-                24BUY7, Mumbai
+                St. Joseph's School, Mahoba, Uttar Pradesh
               </h1>
               <h4 className="text-sm pt-4">
-                Developed full-stack applications using Figma, Framer, HTML,
-                CSS, and JavaScript, reducing development time by 30%. Improved
-                cross-platform compatibility, boosting mobile user engagement by
-                40%. Built an automated contact system that increased customer
-                inquiry conversions by 40%.
-              </h4>
-            </div>
-            <hr />
-          </li>
-          <li
-            ref={timeline3Ref}
-            className={`${
-              timeline3InView
-                ? "animate__animated animate__fadeInRight animate__delay-0s"
-                : "opacity-0"
-            }`}
-          >
-            <div className="timeline-middle">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 20 20"
-                fill="currentColor"
-                className="h-5 w-5"
-              >
-                <path
-                  fillRule="evenodd"
-                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
-                  clipRule="evenodd"
-                />
-              </svg>
-            </div>
-            <div className="timeline-start mb-10 md:text-end">
-              <time className="font-mono italic">Aug 2023 - Nov 2023</time>
-              <div className="text-lg font-black">Data Analysis Intern</div>
-              <h1 style={{ filter: "opacity(0.7)" }} className="text-sm italic">
-                Wissenaire, IIT Bhubaneshwar
-              </h1>
-              <h4 className="text-sm pt-4">
-                Finished comprehensive Machine Learning training, covering
-                Exploratory Data Analysis (EDA), Supervised and Unsupervised
-                Learning techniques, Deep Learning, and Natural Language
-                Processing (NLP). Applied this knowledge to an industry project,
-                implementing advanced models like LightGBM and XGBoost for
-                optimal performance.
+                Scored 93.2% in CBSE Class XII Senior Secondary examinations.
               </h4>
             </div>
             <hr />
@@ -291,7 +245,7 @@ const Journey = () => {
           Hire Me !
         </a>
         <a
-          href="https://docs.google.com/document/d/13ToGWcVPXMT84GA6Dmw-gf_ZbCDDcgjGlWjgPQmovh0/edit?tab=t.0"
+          href="/kritika_resume.pdf"
           className={`sexybutton ${
             button2InView
               ? "animate__animated animate__fadeInUp animate__delay-0s"
